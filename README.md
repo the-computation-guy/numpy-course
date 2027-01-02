@@ -24,6 +24,7 @@ To download everything, click the green **Code** button and then **Download ZIP*
 |---|---|---|---|
 | 1 | Your first array, 0D to 3D | [Watch](https://www.youtube.com/watch?v=sBbl31hdbfU) | [lesson-01](lesson-01) |
 | 2 | `asarray`, `fromiter`, `frombuffer` | coming soon | [lesson-02](lesson-02) |
+| 3 | `arange`, `linspace`, `logspace` | coming soon | [lesson-03](lesson-03) |
 
 ## The project
 
